@@ -2,8 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Ankit Patel — Portfolio",
-  description: "Full-stack developer portfolio",
+  title: "Ankit Patel — Senior Software Engineer | Java & Python Developer",
+  description:
+    "Personal portfolio of Ankit Patel, Senior Software Engineer with 8+ years of experience in Java, Spring Boot, Python, microservices, and cloud-native applications.",
 };
 
 export default function RootLayout({
